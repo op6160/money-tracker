@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 0,
   "include": [
     {
       "regex_amount": "【金額】\\s*([0-9,]+)円",
