@@ -1,5 +1,6 @@
 {
   "Version": 1,
+  "Shortcut": "0.0-a",
   "PayPay": {
     "enable": true,
     "version": 1,
